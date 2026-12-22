@@ -4,7 +4,7 @@
 
 15+ years of experience in modular system architecture, hard-real-time control, and heterogeneous MPSoC/FPGA platforms (AMD Zynq UltraScale+, Embedded Linux / PetaLinux, ARM Cortex-R5 FreeRTOS & Bare-Metal, VxWorks, C/C++).
 
-This account presents a curated engineering portfolio of independent reference architectures across real-time embedded systems, enterprise platform modernization, and quantitative software project management.
+This account presents a curated engineering portfolio of independent reference architectures across real-time embedded systems, enterprise platform modernization, quantitative financial systems, and operations-research software project management.
 
 ---
 
@@ -17,6 +17,7 @@ This account presents a curated engineering portfolio of independent reference a
 | **[realtime-od-kv260](https://github.com/nlahoua/realtime-od-kv260)** | FPGA Vision & Tracking | Real-time dual-core INT8 FPGA object detection, ByteTrack multi-object tracking & Mali-400 OpenGL ES command center |
 | **[ocean-drive-kv260](https://github.com/nlahoua/ocean-drive-kv260)** | Heterogeneous Graphics & DMA | C99 3D engine (DRM/KMS/GBM + OpenGL ES 2.0) paired with a 4-channel Vitis HLS AXI4 DMA video filter co-processor |
 | **[strangler-risk-platform](https://github.com/nlahoua/strangler-risk-platform)** | Enterprise Cloud Architecture | Strangler-Fig modernization platform (Java 21 LTS, Spring Boot 3.5, 26-container isolated TLS topology, Basel III Monte-Carlo & compliance) |
+| **[quant-strategy-platform](https://github.com/nlahoua/quant-strategy-platform)** | Quantitative Finance & Zero-Trust Systems | 34-container bitemporal research & portfolio platform (`as_of` look-ahead barrier, SHA-256 DSR trial ledger, causal DSP/GARCH/stat-arb/HRP engines, German InvStG FIFO tax model & 3D spatial workbench) |
 | **[gitquest](https://github.com/nlahoua/gitquest)** | Engineering PM & Operations Research | *Commit & Co.* deterministic agile simulation & OR suite (CPM/PERT, WSJF 0/1 Knapsack, EVM, Monte-Carlo) in Flutter · **[Live Web App](https://nlahoua.github.io/gitquest/)** |
 
 ---
@@ -25,5 +26,5 @@ This account presents a curated engineering portfolio of independent reference a
 
 - **Embedded & MPSoC:** AMD Zynq UltraScale+ & Zynq-7000, Vitis HLS / Vivado, AXI4 DMA, Embedded Linux (PetaLinux), ARM Cortex-R5 (FreeRTOS, Bare-Metal), VxWorks RTOS
 - **Systems & Real-Time:** C, C++20, Control Engineering & Signal Processing, Real-Time Ethernet, Hardware-in-the-Loop (HIL), DRM/KMS & OpenGL ES 2.0
-- **Architecture & Backend:** Modular System Specification, UML-RT, Java 21 / Spring Boot, Docker, Distributed Microservices, Telemetry (Grafana / InfluxDB)
+- **Architecture & Backend:** Modular System Specification, UML-RT, Java 21 / Spring Boot, Python 3.12 / DuckDB / PyArrow, Docker, Distributed Microservices, Telemetry (Prometheus / Grafana / InfluxDB)
 - **Software Leadership:** Technical Project Lead, System Integration, Requirements Engineering, Quantitative Project Management
